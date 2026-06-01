@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 222 47% 5%;
+  --foreground: 210 40% 96%;
+  --card: 222 36% 8%;
+  --card-foreground: 210 40% 96%;
+  --primary: 205 92% 54%;
+  --primary-foreground: 222 47% 5%;
+  --secondary: 217 32% 14%;
+  --secondary-foreground: 210 40% 96%;
+  --muted: 217 32% 14%;
+  --muted-foreground: 215 16% 70%;
+  --accent: 217 32% 16%;
+  --accent-foreground: 210 40% 96%;
+  --destructive: 0 76% 56%;
+  --destructive-foreground: 210 40% 98%;
+  --border: 217 32% 18%;
+  --input: 217 32% 18%;
+  --ring: 205 92% 54%;
+  --radius: 0.5rem;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(148, 163, 184, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.035) 1px, transparent 1px),
+    hsl(var(--background));
+  background-size:
+    44px 44px,
+    44px 44px,
+    auto;
+  color: hsl(var(--foreground));
+  font-feature-settings:
+    "rlig" 1,
+    "calt" 1;
+}
+
+::selection {
+  background: rgba(56, 189, 248, 0.28);
+}
+
+::-webkit-scrollbar {
+  height: 10px;
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--border));
+  border-radius: 999px;
+}
